@@ -11,7 +11,7 @@ works them: play, pause, seek, volume, stop.
 
 ## What you'll need
 
-- A slayarr server that can be reached over `https` from that house
+- A [slayarr](https://github.com/criticalvideo/slayarr) server that can be reached over `https` from that house
 - One of these boards, a USB-C cable that carries data, and a USB charger
 - [PlatformIO](https://platformio.org/install/cli) on a computer, to put the program on the board once
 
@@ -98,7 +98,7 @@ Opening the USB port from a script can restart the board.
 
 The board is behind that house's router, so your server can't call it. It calls the server instead
 (`POST /cast/helper`), and the server holds the call open until there's an order. The other end is
-`cast/helper.py` in slayarr.
+[`cast/helper.py`](https://github.com/criticalvideo/slayarr/blob/master/cast/helper.py) in slayarr.
 
 | | |
 |---|---|
@@ -123,7 +123,7 @@ These run on a computer, with no board:
     python3 test/bplist_test.py
     python3 test/link_test.py
     python3 test/nets_test.py
-    python3 test/chachapoly_test.py       # needs slayarr in the folder next to this one
+    python3 test/chachapoly_test.py       # needs a clone of slayarr in the folder next to this one
     python3 test/setup_page.py            # the set-up page in a browser, with a pretend board
 
 ## License
