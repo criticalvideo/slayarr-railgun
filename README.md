@@ -1,7 +1,7 @@
 # slayarr railgun
 
 <p align="center">
-  <img src="docs/railgun.jpg" width="800" alt="A railgun board, plugged into USB at Grandpa's house, fires live TV, movies and shows onto his TV. He watches the game without touching a remote.">
+  <img src="docs/railgun.webp" width="100%" alt="You tap a game on your phone at home. The signal reaches the railgun at Grandpa's house, and the railgun beams the game to his TV. No remote needed.">
 </p>
 
 A small board you plug in at someone else's house. It finds their TVs, and those join your list in
