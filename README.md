@@ -1,5 +1,9 @@
 # slayarr railgun
 
+<p align="center">
+  <img src="docs/railgun.jpg" width="800" alt="A railgun board, plugged into USB at Grandpa's house, fires live TV, movies and shows onto his TV. He watches the game without touching a remote.">
+</p>
+
 A small board you plug in at someone else's house. It finds their TVs, and those join your list in
 [slayarr](https://slayarr.com). You tap their TV, and what you picked starts playing. They don't
 touch a thing.
